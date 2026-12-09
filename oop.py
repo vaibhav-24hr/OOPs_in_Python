@@ -2,7 +2,6 @@
 
 
 class Employee:
-
     raise_amount = 1.04
 
     def __init__(self, first, last, pay):
